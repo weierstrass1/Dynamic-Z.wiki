@@ -26,6 +26,7 @@ En el caso de que un sprite dinamico sea Cluster, Extended o de Overworld, la as
 El primer Extra Byte tiene el siguiente formato:
 * LLLL PPP T
 > LLLL: Offset del sprite dentro de la VRAM. Basicamente puedes asignar donde seran cargados los gráficos dentro de la VRAM usando esto.
+
 > PPP: Paleta utilizada, puedes seleccionar cualquiera de las paletas de sprites.
 > T: Si es 0, utiliza las paginas de graficos SP1 y SP2, sino usa las paginas SP3 y SP4.
 
@@ -37,7 +38,9 @@ En este caso el valor 8B seria equivalente a:
 
 * 1000 101 1
 > LLLL = 1000 = 8, seria igual a la octava linea iniciando desde el comienzo de la pagina de gráficos, la pagina de gráficos tiene 16 líneas en total, por lo tanto, esto estaría justo a la mitad.
+
 > PPP = 101 = 5, utilizaría la quinta paleta de sprites, por lo tanto, utilizaría la paleta D.
+
 > T = 1, utilizaría la pagina de graficos SP3/SP4.
 
 En Resumen, los gráficos del sprite iniciarían a la mitad de la pagina SP3/SP4, lo que es igual a que iniciarían al inicio de SP4 y utilizarían la paleta D.
