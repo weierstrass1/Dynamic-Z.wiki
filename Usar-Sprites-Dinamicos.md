@@ -28,6 +28,7 @@ El primer Extra Byte tiene el siguiente formato:
 > LLLL: Offset del sprite dentro de la VRAM. Basicamente puedes asignar donde seran cargados los gráficos dentro de la VRAM usando esto.
 
 > PPP: Paleta utilizada, puedes seleccionar cualquiera de las paletas de sprites.
+
 > T: Si es 0, utiliza las paginas de graficos SP1 y SP2, sino usa las paginas SP3 y SP4.
 
 Ejemplo de uso:
