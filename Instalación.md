@@ -20,7 +20,7 @@ Luego instalar SA-1 usando Asar.
 
 7. Luego del paso 6 saldran mensajes diciendo que esta haciendo el tool, solo deles a la opción “OK”. Luego de la instalación habra un archivo en la carpeta llamado “Variables.txt” que contiene todas las variables utilizadas por el Dynamic Z.
 
-# ¿Qué es instalado con el DZI?
+## ¿Qué es instalado con el DZI?
 
 El DZI Realiza lo siguiente:
 * Instala el parche utilizando asar.
