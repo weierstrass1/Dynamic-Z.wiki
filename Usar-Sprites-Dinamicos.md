@@ -13,6 +13,7 @@ El primer Extra Byte tiene el siguiente formato:
 > SS: Sincronización para sprites de 30FPS, si es 00 realiza sincronización automatica, 01 es para que solo pueda enviar data a la VRAM durante frames pares y 02 es para que solo pueda enviar data a la VRAM durante frames impares. Para el usuario normal, solo deberia usar 00 como valor. Esto queda en desuso si el sprite es 60FPS.
 
 > PPP: Paleta de colores, puedes elegir cualquiera de las 8 paletas de colores destinadas para sprites. Esto es optativo y depende de cada sprite, se recomienda a los desarrolladores siempre implementarlo, ya que, es bastante practico para evitar conflictos con otros sprites.
+
 Ejemplo de uso:
 
 ![Dynamic Sprite Extra Byte](https://i.postimg.cc/L646QYbY/tuto1.png)
