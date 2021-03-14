@@ -1,0 +1,1 @@
+[Instalación](https://github.com/weierstrass1/Dynamic-Z/wiki/Instalación)
